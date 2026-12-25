@@ -1,22 +1,22 @@
 lock_version = 2
-manifest_checksum = "9eadbfd11745ab64eed03c4e4628a203171954b943ff3982bba45a29f9a16b5c"
-target = "aarch64-apple-darwin"
-generator = "1.1.8"
+manifest_checksum = "6ae3e243af972b5cb0c767aea5deff6cb89d21ab9943d0d0bd62dbc563b4c88a"
+target = "x86_64-unknown-linux-gnu"
+generator = "1.2.1"
 
 [root_dependencies]
-"言令" = "言令@1.0.0#e526f172db95-385c0fb663881f18"
+"言令" = "言令@1.0.0#e526f172db95-ccd8a81eece5b50e"
 
 [root_dev_dependencies]
 
 [[package]]
-id = "言令@1.0.0#e526f172db95-385c0fb663881f18"
+id = "言令@1.0.0#e526f172db95-ccd8a81eece5b50e"
 name = "言令"
 version = "1.0.0"
 source = "path:../.."
-checksum = "385c0fb663881f18755af52d7f6f05d5c0d4f899dcd53060c56e15fae4bdd80c"
+checksum = "ccd8a81eece5b50eaf33a2b794a8e8d9c34141f9b1439a5a595bb52cb559c1ec"
 entry = "src/言令.yx"
-target = "aarch64-apple-darwin"
-minimum_yanxu = ">=1.1.6"
+target = "x86_64-unknown-linux-gnu"
+minimum_yanxu = ">=1.2.1"
 
 [package.dependencies]
 
