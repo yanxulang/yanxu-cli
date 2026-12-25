@@ -35,8 +35,8 @@ jobs:
           test -d tests
           test -d benchmarks
           test -d integration/消费者
-          grep -F '版本 = "1.0.0"' 言序.toml
-          grep -F '公 定 版本：文 为 「1.0.0」；' src/言令.yx
+          grep -F '版本 = "1.1.0"' 言序.toml
+          grep -F '公 定 版本：文 为 「1.1.0」；' src/言令.yx
           grep -F '言序 = ">=1.2.1"' 言序.toml
           grep -F '许可 = "MIT"' 言序.toml
           grep -F '文件 = []' 言序.toml
