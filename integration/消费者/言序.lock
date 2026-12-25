@@ -4,16 +4,16 @@ target = "x86_64-unknown-linux-gnu"
 generator = "1.2.1"
 
 [root_dependencies]
-"言令" = "言令@1.0.0#e526f172db95-ccd8a81eece5b50e"
+"言令" = "言令@1.1.0#e526f172db95-4b5856b74075aa0d"
 
 [root_dev_dependencies]
 
 [[package]]
-id = "言令@1.0.0#e526f172db95-ccd8a81eece5b50e"
+id = "言令@1.1.0#e526f172db95-4b5856b74075aa0d"
 name = "言令"
-version = "1.0.0"
+version = "1.1.0"
 source = "path:../.."
-checksum = "ccd8a81eece5b50eaf33a2b794a8e8d9c34141f9b1439a5a595bb52cb559c1ec"
+checksum = "4b5856b74075aa0d1718c86d80bb5dc8794b7681f3ccb7f25561b440cd53c87c"
 entry = "src/言令.yx"
 target = "x86_64-unknown-linux-gnu"
 minimum_yanxu = ">=1.2.1"
