@@ -1,22 +1,22 @@
 lock_version = 2
-manifest_checksum = "6ae3e243af972b5cb0c767aea5deff6cb89d21ab9943d0d0bd62dbc563b4c88a"
+manifest_checksum = "f249f7188f95183f9b17abd146f8803c58d4cf2b53634a080872d009557bf95d"
 target = "x86_64-unknown-linux-gnu"
-generator = "1.2.1"
+generator = "2.0.0"
 
 [root_dependencies]
-"言令" = "言令@1.1.0#e526f172db95-22c617851f4c3b76"
+"言令" = "言令@2.0.0#e526f172db95-91cd380f36432342"
 
 [root_dev_dependencies]
 
 [[package]]
-id = "言令@1.1.0#e526f172db95-22c617851f4c3b76"
+id = "言令@2.0.0#e526f172db95-91cd380f36432342"
 name = "言令"
-version = "1.1.0"
+version = "2.0.0"
 source = "path:../.."
-checksum = "22c617851f4c3b7677a9b34806a29845ad02f4eebda9c2571a61501bfc8f9053"
+checksum = "91cd380f36432342bad68acf1b268d66cbb4add4c568a023efa6d6d08441347f"
 entry = "src/言令.yx"
 target = "x86_64-unknown-linux-gnu"
-minimum_yanxu = ">=1.2.1"
+minimum_yanxu = ">=2.0.0"
 
 [package.dependencies]
 
