@@ -20,7 +20,7 @@ jobs:
         with:
           repository: YanXuLang/yanxu
           path: .yanxu/toolchain
-          ref: v1.2.1
+          ref: v2.0.0
       - name: 构建当前稳定言序
         run: cargo build --manifest-path .yanxu/toolchain/Cargo.toml --locked --bin yanxu
       - name: 清单、权限与文档结构
@@ -35,9 +35,9 @@ jobs:
           test -d tests
           test -d benchmarks
           test -d integration/消费者
-          grep -F '版本 = "1.1.0"' 言序.toml
-          grep -F '公 定 版本：文 为 「1.1.0」；' src/言令.yx
-          grep -F '言序 = ">=1.2.1"' 言序.toml
+          grep -F '版本 = "2.0.0"' 言序.toml
+          grep -F '公 定 版本：文 为 「2.0.0」；' src/言令.yx
+          grep -F '言序 = ">=2.0.0"' 言序.toml
           grep -F '许可 = "MIT"' 言序.toml
           grep -F '文件 = []' 言序.toml
           grep -F '网络 = []' 言序.toml
@@ -119,11 +119,11 @@ jobs:
           fi
 
   compatibility:
-    name: 言序 1.2.1 · ${{ matrix.os }}
+    name: 言序 2.0.0 · ${{ matrix.os }}
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, macos-latest, windows-latest]
+        os: [ubuntu-latest, macos-15, windows-latest]
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6
@@ -131,7 +131,7 @@ jobs:
         with:
           repository: YanXuLang/yanxu
           path: .yanxu/toolchain
-          ref: v1.2.1
+          ref: v2.0.0
       - name: 构建最低言序
         run: cargo build --manifest-path .yanxu/toolchain/Cargo.toml --locked --bin yanxu
       - name: 跨平台兼容验证
